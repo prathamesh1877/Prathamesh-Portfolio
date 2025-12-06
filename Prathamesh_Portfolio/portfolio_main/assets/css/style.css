@@ -1,0 +1,7 @@
+.custom-input:focus{border-color: gray;   /* change border color */ box-shadow: 0 0 0 0.25rem #8dccb3; /* optional glow */}
+.navbar-toggler{color:  gray !important}
+.skill-link{color: black;}
+.skill-link.active {color:  gray !important;}
+.skill-link:focus, .skill-link:hover{color: gray !important;}
+.accordion-button:not(.collapsed){background-color: #F8F9FA !important; }
+.accordion-button:focus{box-shadow: none}
